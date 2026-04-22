@@ -1,0 +1,31 @@
+{
+  "name": "workspace-graph-studio",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Local workspace intelligence app with realtime project detection and 3D code graph visualization",
+  "type": "module",
+  "workspaces": [
+    "apps/*",
+    "packages/*"
+  ],
+  "scripts": {
+    "dev": "concurrently -n server,web -c magenta,cyan \"npm run dev -w @wgs/server\" \"npm run dev -w @wgs/web\"",
+    "dev:server": "npm run dev -w @wgs/server",
+    "dev:web": "npm run dev -w @wgs/web",
+    "build": "npm run build --workspaces --if-present",
+    "lint": "npm run lint --workspaces --if-present",
+    "typecheck": "npm run typecheck --workspaces --if-present"
+  },
+  "keywords": [
+    "graph",
+    "workspace",
+    "code-intelligence",
+    "3d-graph",
+    "realtime"
+  ],
+  "author": "",
+  "license": "MIT",
+  "devDependencies": {
+    "concurrently": "^9.2.1"
+  }
+}

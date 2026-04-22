@@ -1,0 +1,23 @@
+{
+    "name": "@wgs/shared",
+    "private": true,
+    "version": "0.1.0",
+    "type": "module",
+    "main": "./dist/index.js",
+    "types": "./src/index.ts",
+    "exports": {
+        ".": {
+            "types": "./src/index.ts",
+            "import": "./dist/index.js"
+        }
+    },
+    "scripts": {
+        "build": "tsc -p tsconfig.json",
+        "dev": "tsc -p tsconfig.json --watch",
+        "typecheck": "tsc -p tsconfig.json --pretty false"
+    },
+    "dependencies": {},
+    "devDependencies": {
+        "typescript": "~6.0.2"
+    }
+}
